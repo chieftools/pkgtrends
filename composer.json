@@ -17,7 +17,7 @@
         "google/cloud-bigquery": "1.39.*",
         "guzzlehttp/guzzle": "8.6.*",
         "laracasts/utilities": "3.2.*",
-        "laravel/framework": "13.44.*",
+        "laravel/framework": "13.45.*",
         "laravel/helpers": "1.10.*",
         "laravel/tinker": "3.2.*",
         "sentry/sentry-laravel": "4.31.*",
