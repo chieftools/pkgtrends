@@ -15,9 +15,9 @@
     "require": {
         "php": "^8.4",
         "google/cloud-bigquery": "1.40.*",
-        "guzzlehttp/guzzle": "8.8.*",
+        "guzzlehttp/guzzle": "8.9.*",
         "laracasts/utilities": "3.2.*",
-        "laravel/framework": "13.48.*",
+        "laravel/framework": "13.49.*",
         "laravel/helpers": "1.10.*",
         "laravel/tinker": "3.2.*",
         "sentry/sentry-laravel": "4.32.*",
