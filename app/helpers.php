@@ -80,7 +80,7 @@ function static_asset(?string $path = null): string
 
     // Browsers keep these files for a year, raise the version when the icons change
     if (str_starts_with($path, 'icons/')) {
-        $path .= '?v=2';
+        $path .= '?v=3';
     }
 
     return "{$url}/{$path}";
